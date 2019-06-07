@@ -268,7 +268,7 @@ you should both optimize and run a JavaScript minifier afterwards.
 
 Things to keep in mind with wasm2js's output:
 
- * It is not possible to match WebAssemblty semantics 100% precisely with fast
+ * It is not possible to match WebAssembly semantics 100% precisely with fast
    JavaScript code. For example, every load and store may trap, and to make
    JavaScript do the same we'd need to add checks everywhere, which would be
    large and slow. Instead, wasm2js assumes loads and stores do not trap, that
